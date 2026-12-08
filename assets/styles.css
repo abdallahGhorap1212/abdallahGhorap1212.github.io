@@ -320,6 +320,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-weight: 500;
   color: var(--text-soft);
 }
+.hero-role .role-part { white-space: nowrap; }
 .hero-rotator {
   margin-top: 10px;
   font-family: var(--font-mono);
