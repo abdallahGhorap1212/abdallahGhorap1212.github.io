@@ -1,544 +1,536 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abdallah Ghorap — Software Engineer | Backend (PHP, Laravel) | FinTech &amp; Payment Systems</title>
-  <meta name="description" content="Backend software engineer building PayGate at EbePayment — payment-integration APIs, POS terminal integration, wallets and settlements. 3+ years of production Laravel for clients in Egypt and Saudi Arabia.">
+  <meta name="description" content="Backend software engineer building PayGate at EbePayment — payment integration, POS terminal integration, wallets and settlements. 3+ years of production Laravel for clients in Egypt and Saudi Arabia.">
   <meta name="author" content="Abdallah Salah Eldin">
-  <meta name="theme-color" content="#0a0e13">
+  <meta name="theme-color" content="#f4f1ea">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Abdallah Ghorap — Software Engineer | Backend (PHP, Laravel) | FinTech & Payment Systems">
   <meta property="og:description" content="Payment gateways, wallets, settlements and merchant platforms — production Laravel systems serving 11K+ users and 1K+ merchants.">
-    <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary">
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2334d399'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%2303140d'%3EAG%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231b1b1b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23f4f1ea'%3EAG%3C/text%3E%3C/svg%3E">
 
-  <script>
-    (function () {
-      var t = null;
-      var q = /[?&]theme=(light|dark)\b/.exec(location.search);
-      if (q) { t = q[1]; } else { try { t = localStorage.getItem("theme"); } catch (e) {} }
-      if (t !== "light" && t !== "dark") {
-        t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-      }
-      document.documentElement.setAttribute("data-theme", t);
-      document.documentElement.classList.add("js");
-    })();
-  </script>
+  <script>document.documentElement.classList.add("js");</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <!-- Icon sprite -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
-    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
-    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
-    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
-    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
-    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
-    <symbol id="i-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
-    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
-    <symbol id="i-radio" viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></symbol>
-    <symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol>
-    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
-    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
-    <symbol id="i-pos" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2"/><rect width="8" height="5" x="8" y="5" rx="1"/><path d="M9 14h.01"/><path d="M12 14h.01"/><path d="M15 14h.01"/><path d="M9 17h.01"/><path d="M12 17h.01"/><path d="M15 17h.01"/></symbol>
-    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
-    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></symbol>
-    <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
-    <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
-  </svg>
-
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ============ NAV ============ -->
   <header class="nav" id="top">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Abdallah Ghorap — home">
-        <span class="brand-mark">AG</span>
-        <span class="brand-path">~/<b>abdallah</b></span>
-      </a>
-
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">A. Ghorap</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
       <nav aria-label="Primary">
         <ul class="nav-links" id="nav-links">
           <li><a href="#paygate">PayGate</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Work</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-cv" href="assets/Abdallah_Ghorap_CV.pdf" download>CV (PDF)</a></li>
         </ul>
       </nav>
-
-      <div class="nav-actions">
-        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme">
-          <svg class="i icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
-          <svg class="i icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
-        </button>
-        <a class="btn btn-primary nav-cta" href="assets/Abdallah_Ghorap_CV.pdf" download>
-          <svg class="i" aria-hidden="true"><use href="#i-download"/></svg> CV
-        </a>
-        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-          <svg class="i" aria-hidden="true"><use href="#i-menu"/></svg>
-        </button>
-      </div>
     </div>
   </header>
 
   <main id="main">
+
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <a class="status-pill" href="#paygate"><span class="status-dot"></span> Now building <b>PayGate</b> · FinTech · Cairo, Egypt</a>
-            <h1>Abdallah <span class="accent">Ghorap</span></h1>
-            <p class="hero-role"><span class="role-part">Software Engineer</span> | <span class="role-part">Backend (PHP, Laravel)</span><br><span class="role-part">FinTech &amp; Payment Systems</span></p>
-            <p class="hero-rotator" aria-hidden="true">
-              <span class="prompt">$</span> building <span class="word" data-rotate='["payment gateways","wallets & settlements","merchant platforms","REST APIs that scale","real-time systems"]'>payment gateways</span><span class="caret"></span>
-            </p>
-            <p class="hero-summary">
-              I build production Laravel systems where money moves. Right now I'm building <strong>PayGate</strong> at EbePayment:
-              a payment-integration API that merchants plug into with one signed request, plus the merchant back-office and the
-              link between EBE POS machines and the platform. Before that I shipped platforms for clients in Egypt and Saudi Arabia.
-            </p>
-            <div class="hero-cta">
-              <a class="btn btn-primary" href="#contact">
-                Get in touch <svg class="i" aria-hidden="true"><use href="#i-arrow-r"/></svg>
-              </a>
-              <a class="btn btn-ghost" href="assets/Abdallah_Ghorap_CV.pdf" download>
-                <svg class="i" aria-hidden="true"><use href="#i-download"/></svg> Download CV
-              </a>
-            </div>
-            <div class="hero-social">
-              <a class="icon-btn" href="https://github.com/abdallahGhorap1212" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
-              <a class="icon-btn" href="https://www.linkedin.com/in/abdallahghorap19/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
-              <a class="icon-btn" href="mailto:abdallahghorap8@gmail.com" aria-label="Email"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></a>
-              <a class="icon-btn" href="https://wa.me/201228739657" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></a>
-            </div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Cairo, Egypt · backend &amp; payments</p>
+          <h1>Abdallah<br>Ghorap</h1>
+          <p class="role"><span>Software Engineer</span> | <span>Backend (PHP, Laravel)</span><br><span>FinTech &amp; Payment Systems</span></p>
+          <p class="lede">I build production Laravel systems where money moves. Right now I'm building <a href="#paygate">PayGate</a> at EbePayment: the payment platform merchants plug into once, its back-office, and the link between EBE POS machines and the platform. I've also shipped platforms for clients in Egypt and Saudi Arabia.</p>
+          <div class="cta">
+            <a class="btn btn-solid" href="#contact">Get in touch</a>
+            <a class="btn" href="assets/Abdallah_Ghorap_CV.pdf" download>Download CV</a>
           </div>
-
-          <div class="terminal reveal" aria-label="Profile summary as an API response">
-            <div class="terminal-bar"><i></i><i></i><i></i><span class="terminal-title">api — zsh</span></div>
-<pre class="terminal-body"><span class="t-method">GET</span> <span class="t-path">/api/v1/engineers/abdallah</span>
-<span class="t-dim">Accept: application/json</span>
-
-<span class="t-ok">HTTP/1.1 200 OK</span> <span class="t-dim">· 38ms</span>
-{
-  <span class="t-key">"role"</span>: <span class="t-str">"Software Engineer, Backend"</span>,
-  <span class="t-key">"now"</span>: <span class="t-str">"PayGate @ EbePayment"</span>,
-  <span class="t-key">"stack"</span>: [<span class="t-str">"PHP 8"</span>, <span class="t-str">"Laravel 11"</span>, <span class="t-str">"MySQL"</span>, <span class="t-str">"Redis"</span>],
-  <span class="t-key">"focus"</span>: [<span class="t-str">"FinTech"</span>, <span class="t-str">"Payments"</span>, <span class="t-str">"APIs"</span>],
-  <span class="t-key">"gateways_integrated"</span>: <span class="t-num">10</span>,
-  <span class="t-key">"users_served"</span>: <span class="t-num">11000</span>,
-  <span class="t-key">"workflow"</span>: <span class="t-str">"AI-first, spec-driven"</span>,
-  <span class="t-key">"location"</span>: <span class="t-str">"Cairo, EG"</span>,
-  <span class="t-key">"available"</span>: <span class="t-bool">true</span>
-}</pre>
-          </div>
-        </div>
-
-        <ul class="stats reveal">
-          <li class="stat"><div class="stat-value"><span data-count="3">3</span><span class="suffix">+</span></div><div class="stat-label">Years in production</div></li>
-          <li class="stat"><div class="stat-value"><span data-count="11">11</span><span class="suffix">K+</span></div><div class="stat-label">Users served</div></li>
-          <li class="stat"><div class="stat-value"><span data-count="15">15</span><span class="suffix">+</span></div><div class="stat-label">Platforms built</div></li>
-          <li class="stat"><div class="stat-value"><span data-count="10">10</span><span class="suffix">+</span></div><div class="stat-label">Payment gateways integrated</div></li>
-          <li class="stat"><div class="stat-value"><span data-count="5900">5,900</span><span class="suffix">+</span></div><div class="stat-label">Automated tests written</div></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ NOW: PAYGATE ============ -->
-    <section class="section spotlight" id="paygate">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">now building</span>
-          <h2 class="section-title">PayGate: payment integration at EbePayment</h2>
-          <p class="section-lead">
-            I'm a backend engineer on PayGate, the FinTech payment platform from EbePayment in Egypt. Merchants and platforms
-            integrate once with a signed API to create payment links, receive signed webhooks, confirm status, refund, and
-            charge saved cards. My part covers the gateway API, the merchant back-office, the integration between EBE POS
-            machines and the platform, and the public developer docs.
+          <p class="elsewhere">
+            <a href="https://github.com/abdallahGhorap1212" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/abdallahghorap19/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="mailto:abdallahghorap8@gmail.com">Email</a>
+            <a href="https://wa.me/201228739657" target="_blank" rel="noopener">WhatsApp</a>
           </p>
         </div>
 
-        <div class="spot-grid">
-          <div class="spot-main reveal">
-            <ol class="flow">
-              <li>
-                <span class="flow-n">01</span>
-                <div><h3>Sign</h3><p>The merchant's server signs every request with HMAC-SHA256. The shared secret never travels.</p></div>
-              </li>
-              <li>
-                <span class="flow-n">02</span>
-                <div><h3>Create a payment link</h3><p><code>POST /v1/payments/create</code> returns a hosted <code>payment_url</code>. The link can also go to the customer by SMS.</p></div>
-              </li>
-              <li>
-                <span class="flow-n">03</span>
-                <div><h3>Signed webhook</h3><p>The result is posted to the merchant's <code>notification_url</code>, signed and safe to de-duplicate by <code>ref_number</code>.</p></div>
-              </li>
-              <li>
-                <span class="flow-n">04</span>
-                <div><h3>Confirm &amp; reconcile</h3><p>The merchant confirms with <code>/v1/payment/status</code>. A refund holds the merchant's balance, and stale payments expire on their own.</p></div>
-              </li>
-            </ol>
-            <div class="spot-actions">
-              <a class="btn btn-primary" href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener">
-                <svg class="i" aria-hidden="true"><use href="#i-book"/></svg> Read the API docs
-              </a>
-              <a class="btn btn-ghost" href="https://ebepayment.com" target="_blank" rel="noopener">
-                ebepayment.com <svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
-              </a>
-            </div>
+        <div class="hero-index">
+          <p class="fig-cap">Six systems I built, each one running. Pick one to read about it.</p>
+          <div class="tiles">
+            <a class="tile" href="#paygate" id="tile-paygate">
+              <svg class="anim" viewBox="0 0 200 110" aria-hidden="true">
+                <rect class="tb" x="6" y="41" width="46" height="28"/><text class="tt" x="12" y="59">shop</text>
+                <rect class="tb hot" x="72" y="41" width="58" height="28"/><text class="tt" x="80" y="59">gateway</text>
+                <rect class="tb" x="150" y="12" width="44" height="20"/><rect class="tb" x="150" y="45" width="44" height="20"/><rect class="tb" x="150" y="78" width="44" height="20"/>
+                <path class="tw" d="M52 55 H72 M130 55 L150 22 M130 55 H150 M130 55 L150 88"/>
+                <circle r="4" class="dot"><animateMotion dur="2.8s" repeatCount="indefinite" path="M52 55 H72 M130 55 L150 22"/></circle>
+                <circle r="4" class="dot dot2"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite" path="M52 55 H72 M130 55 L150 88"/></circle>
+              </svg>
+              <b>PayGate</b><span>one integration, 10+ processors</span>
+            </a>
+            <a class="tile" href="#p-superapp" id="tile-superapp">
+              <svg class="anim" viewBox="0 0 200 110" aria-hidden="true">
+                <rect class="tb" x="8" y="40" width="66" height="34" rx="5"/><text class="tt" x="17" y="61">wallet A</text>
+                <rect class="tb" x="126" y="40" width="66" height="34" rx="5"/><text class="tt" x="135" y="61">wallet B</text>
+                <path class="tw" d="M74 57 H126"/>
+                <circle r="5" class="dot"><animateMotion dur="2.4s" repeatCount="indefinite" path="M74 57 H126"/></circle>
+                <g class="bubble"><rect class="tb" x="80" y="10" width="40" height="18" rx="9"/><circle class="bd" cx="92" cy="19" r="2"/><circle class="bd" cx="100" cy="19" r="2"/><circle class="bd" cx="108" cy="19" r="2"/></g>
+                <text class="tt" x="74" y="96">transfer · chat</text>
+              </svg>
+              <b>Super-App</b><span>payments, transfers, chat</span>
+            </a>
+            <a class="tile" href="#p-ride" id="tile-ride">
+              <svg class="anim" viewBox="0 0 200 110" aria-hidden="true">
+                <path class="map" d="M0 30 H200 M0 62 H200 M0 94 H200 M44 0 V110 M98 0 V110 M152 0 V110"/>
+                <path class="route" d="M22 94 H98 V30 H168"/>
+                <g class="pin"><path d="M162.6 18.5 L168 30 L173.4 18.5 Z"/><circle cx="168" cy="16" r="6"/><circle class="pin-c" cx="168" cy="16" r="2.2"/></g>
+                <circle r="5" class="dot"><animateMotion dur="3.2s" repeatCount="indefinite" path="M22 94 H98 V30 H168"/></circle>
+              </svg>
+              <b>Ride-Hailing</b><span>dispatch, zone pricing, wallets</span>
+            </a>
+            <a class="tile" href="#p-rosca" id="tile-rosca">
+              <svg class="anim" viewBox="0 0 200 110" aria-hidden="true">
+                <circle class="ring" cx="100" cy="55" r="38"/>
+                <g class="members"><circle cx="100" cy="17" r="6"/><circle cx="133" cy="36" r="6"/><circle cx="133" cy="74" r="6"/><circle cx="100" cy="93" r="6"/><circle cx="67" cy="74" r="6"/><circle cx="67" cy="36" r="6"/></g>
+                <g class="turn"><circle class="hl" cx="100" cy="17" r="10"/></g>
+                <text class="tt" x="90" y="58">pot</text>
+              </svg>
+              <b>Savings Groups</b><span>each round, one member is paid</span>
+            </a>
+            <a class="tile" href="#p-clinics" id="tile-clinics">
+              <svg class="anim" viewBox="0 0 200 110" aria-hidden="true">
+                <rect class="tb" x="18" y="10" width="164" height="90" rx="3"/>
+                <text class="tt" x="30" y="29">Rx</text>
+                <rect class="ln" x="30" y="40" width="96" height="8"/>
+                <rect class="ln warn" x="30" y="56" width="96" height="8"/>
+                <rect class="ln" x="30" y="72" width="70" height="8"/>
+                <text class="flag" x="134" y="64">allergy</text>
+              </svg>
+              <b>Clinics SaaS</b><span>prescriptions with allergy checks</span>
+            </a>
+            <a class="tile" href="#p-tawazun" id="tile-tawazun">
+              <svg class="anim" viewBox="0 0 200 110" aria-hidden="true">
+                <text class="tt" x="40" y="20">debit</text><text class="tt" x="124" y="20">credit</text>
+                <path class="axis" d="M100 8 V84"/>
+                <rect class="bar" x="30" y="30" width="60" height="10"/><rect class="bar b2" x="30" y="46" width="60" height="10"/>
+                <rect class="bar cr" x="110" y="30" width="60" height="10"/><rect class="bar cr b2" x="110" y="46" width="60" height="10"/>
+                <text class="ok" x="72" y="100">balanced</text>
+              </svg>
+              <b>Tawazun</b><span>double-entry accounting</span>
+            </a>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="terminal reveal" aria-label="Example PayGate integration request">
-            <div class="terminal-bar"><i></i><i></i><i></i><span class="terminal-title">create-payment.php</span></div>
-<pre class="terminal-body"><span class="t-dim">// 1. sign: ref_number + amount</span>
-$signature = <span class="t-key">hash_hmac</span>(<span class="t-str">'sha256'</span>,
-    $refNumber . (string) (float) $amount, $sharedSecret);
+    <!-- ============ NUMBERS ============ -->
+    <div class="wrap">
+      <ul class="numbers">
+        <li><b>3+</b><span>years in production</span></li>
+        <li><b>11K+</b><span>users served</span></li>
+        <li><b>15+</b><span>platforms built</span></li>
+        <li><b>10+</b><span>payment gateways integrated</span></li>
+        <li><b>5,900+</b><span>automated tests written</span></li>
+      </ul>
+    </div>
 
-<span class="t-dim">// 2. create the payment link</span>
-<span class="t-method">POST</span> <span class="t-path">/api/v1/payments/create</span>
-{
-  <span class="t-key">"ref_number"</span>: <span class="t-str">"ORDER-1001"</span>,
-  <span class="t-key">"amount"</span>: <span class="t-num">150.5</span>,
-  <span class="t-key">"service_owner_name"</span>: <span class="t-str">"Mona Adel"</span>,
-  <span class="t-key">"email"</span>: <span class="t-str">"mona@example.com"</span>,
-  <span class="t-key">"phone"</span>: <span class="t-str">"01000000000"</span>,
-  <span class="t-key">"notification_url"</span>: <span class="t-str">"https://shop.example/hooks/paygate"</span>,
-  <span class="t-key">"redirect_url"</span>: <span class="t-str">"https://shop.example/pay/return"</span>,
-  <span class="t-key">"signature"</span>: <span class="t-str">"9e2b…c41f"</span>
-}
-
-<span class="t-ok">HTTP/1.1 200 OK</span>
-{ <span class="t-key">"success"</span>: <span class="t-bool">true</span>, <span class="t-key">"data"</span>: { <span class="t-key">"payment_url"</span>: <span class="t-str">"https://…"</span> } }</pre>
+    <!-- ============ PAYGATE ============ -->
+    <section class="section" id="paygate">
+      <div class="wrap">
+        <div class="case-head reveal">
+          <div>
+            <p class="kicker">Now building · PayGate at EbePayment</p>
+            <h2>Payments a merchant can plug into once</h2>
+          </div>
+          <div class="case-intro">
+            <p>PayGate is the FinTech payment platform from EbePayment in Egypt. Merchants and platforms integrate it once to create payment links, receive signed results, confirm payments, refund, and charge saved cards.</p>
+            <p>My part covers the gateway, the merchant back-office, the integration between EBE POS machines and the platform, and the public developer docs.</p>
+            <p class="links">
+              <a href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener">Read the developer docs →</a>
+              <a href="https://ebepayment.com" target="_blank" rel="noopener">ebepayment.com →</a>
+            </p>
           </div>
         </div>
 
-        <div class="spot-cards">
-          <article class="spot-card reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-pos"/></svg></div>
+        <figure class="diagram reveal" aria-label="Animated diagram of one payment moving through PayGate">
+          <figcaption><span>fig. — one payment through PayGate</span><span class="live">running</span></figcaption>
+
+          <svg class="anim diagram-wide" viewBox="0 36 660 254" aria-hidden="true">
+            <path class="tw" d="M128 70 H250"/>
+            <path class="tw" d="M380 70 H480"/>
+            <path class="tw" d="M545 92 V150"/>
+            <path class="tw" d="M470 172 H380"/>
+            <path class="tw" d="M250 172 H128"/>
+            <path class="tw" d="M100 150 L262 92"/>
+            <path class="tw" d="M315 194 V236"/>
+            <rect class="tb" x="8" y="48" width="120" height="44"/><text class="bl" x="22" y="68">Merchant</text><text class="bs" x="22" y="83">server</text>
+            <rect class="tb hot" x="250" y="48" width="130" height="44"/><text class="bl" x="264" y="68">PayGate</text><text class="bs" x="264" y="83">gateway</text>
+            <rect class="tb" x="480" y="48" width="130" height="44"/><text class="bl" x="494" y="68">Payment page</text><text class="bs" x="494" y="83">customer pays</text>
+            <rect class="tb" x="470" y="150" width="182" height="44"/><text class="bl" x="484" y="170">Processors (10+)</text><text class="bs" x="484" y="185">Paymob · Fawry · PayTabs</text>
+            <rect class="tb hot" x="250" y="150" width="130" height="44"/><text class="bl" x="264" y="170">Notification</text><text class="bs" x="264" y="185">signed result</text>
+            <rect class="tb" x="8" y="150" width="120" height="44"/><text class="bl" x="22" y="170">Merchant</text><text class="bs" x="22" y="185">confirms order</text>
+            <rect class="tb" x="230" y="236" width="170" height="44"/><text class="bl" x="244" y="256">Reconciliation</text><text class="bs" x="244" y="271">EBE POS · daily sync</text>
+            <text class="step" x="134" y="62">1 signed request<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="1;1;.3;.3" keyTimes="0;.18;.2;1"/></text>
+            <text class="step" x="386" y="62">2 payment link<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values=".3;.3;1;1;.3;.3" keyTimes="0;.17;.19;.33;.35;1"/></text>
+            <text class="step" x="552" y="126">3 charged<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values=".3;.3;1;1;.3;.3" keyTimes="0;.32;.34;.42;.44;1"/></text>
+            <text class="step" x="140" y="210">4 signed result<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values=".3;.3;1;1;.3;.3" keyTimes="0;.41;.43;.74;.76;1"/></text>
+            <text class="step" x="30" y="125">5 confirm<animate attributeName="opacity" dur="9s" repeatCount="indefinite" values=".3;.3;1;1" keyTimes="0;.73;.75;1"/></text>
+            <circle r="6" class="dot"><animateMotion dur="9s" repeatCount="indefinite" path="M128 70 H250 M380 70 H480 M545 92 V150 M470 172 H380 M250 172 H128 M100 150 L262 92"/></circle>
+          </svg>
+
+          <svg class="anim diagram-tall" viewBox="0 0 340 568" aria-hidden="true">
+            <path class="tw" d="M150 54 V514"/>
+            <rect class="tb" x="40" y="10" width="220" height="44"/><text class="bl" x="56" y="30">Merchant</text><text class="bs" x="56" y="46">server</text>
+            <rect class="tb hot" x="40" y="94" width="220" height="44"/><text class="bl" x="56" y="114">PayGate</text><text class="bs" x="56" y="130">gateway</text>
+            <rect class="tb" x="40" y="178" width="220" height="44"/><text class="bl" x="56" y="198">Payment page</text><text class="bs" x="56" y="214">customer pays</text>
+            <rect class="tb" x="40" y="262" width="220" height="44"/><text class="bl" x="56" y="282">Processors (10+)</text><text class="bs" x="56" y="298">Paymob · Fawry · PayTabs</text>
+            <rect class="tb hot" x="40" y="346" width="220" height="44"/><text class="bl" x="56" y="366">Notification</text><text class="bs" x="56" y="382">signed result</text>
+            <rect class="tb" x="40" y="430" width="220" height="44"/><text class="bl" x="56" y="450">Merchant</text><text class="bs" x="56" y="466">confirms order</text>
+            <rect class="tb" x="40" y="514" width="220" height="44"/><text class="bl" x="56" y="534">Reconciliation</text><text class="bs" x="56" y="550">EBE POS · daily sync</text>
+            <text class="step" x="162" y="78">1 signed request<animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values="1;1;.3;.3" keyTimes="0;.2;.22;1"/></text>
+            <text class="step" x="162" y="162">2 payment link<animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values=".3;.3;1;1;.3;.3" keyTimes="0;.19;.21;.4;.42;1"/></text>
+            <text class="step" x="162" y="246">3 charged<animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values=".3;.3;1;1;.3;.3" keyTimes="0;.39;.41;.6;.62;1"/></text>
+            <text class="step" x="162" y="330">4 signed result<animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values=".3;.3;1;1;.3;.3" keyTimes="0;.59;.61;.8;.82;1"/></text>
+            <text class="step" x="162" y="414">5 confirm<animate attributeName="opacity" dur="7.5s" repeatCount="indefinite" values=".3;.3;1;1" keyTimes="0;.79;.81;1"/></text>
+            <circle r="6" class="dot"><animateMotion dur="7.5s" repeatCount="indefinite" path="M150 54 V94 M150 138 V178 M150 222 V262 M150 306 V346 M150 390 V430"/></circle>
+          </svg>
+
+          <ul class="legend">
+            <li><b>Signed</b>HMAC-SHA256 on every call. The shared secret never travels.</li>
+            <li><b>No double charge</b>The same order can't be paid twice.</li>
+            <li><b>Trusted results</b>Every notification is signed and safe to de-duplicate.</li>
+            <li><b>Safe refunds</b>A refund holds the merchant's balance and can't run twice.</li>
+            <li><b>Reconciled</b>POS and settlement transactions are matched daily.</li>
+          </ul>
+        </figure>
+
+        <div class="notes">
+          <article class="note reveal">
             <h3>EBE POS integration</h3>
             <p>I connect merchants' EBE POS machines to PayGate. Each terminal is registered by serial number, TID and MID with its own token. A daily per-terminal sync pulls POS and settlement transactions and reconciles them against PayGate records, with Excel reports.</p>
           </article>
-          <article class="spot-card reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div>
+          <article class="note reveal">
             <h3>Purpose-bound signatures</h3>
             <p>Separate HMAC signatures for payment, saved-card, refund and merchant calls. A signature made for one action is refused on another, and a token signature only works for its own card.</p>
           </article>
-          <article class="spot-card reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-card"/></svg></div>
+          <article class="note reveal">
             <h3>Saved cards &amp; refunds</h3>
-            <p>The card token comes back in the signed webhook, so the merchant can charge the card later with no payment page. Refunds hold the merchant's balance, and a duplicate refund is rejected with <code>409</code>.</p>
+            <p>The card token comes back in the signed notification, so the merchant can charge the card later with no payment page. Refunds hold the merchant's balance, and a payment can't be refunded twice.</p>
           </article>
-          <article class="spot-card reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></div>
+          <article class="note reveal">
             <h3>Developer docs</h3>
-            <p>Quick start, signatures with test vectors in PHP and Node.js, webhooks, statuses and errors. The docs also include an OpenAPI 3.1 spec, every page in Markdown, and a Postman collection.</p>
+            <p>Quick start, signatures with test vectors in PHP and Node.js, notifications, statuses and errors. The docs also include an OpenAPI 3.1 spec, every page in Markdown, and a Postman collection.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ ABOUT ============ -->
-    <section class="section section-alt" id="about">
-      <div class="container">
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="wrap">
         <div class="section-head reveal">
-          <span class="eyebrow">about</span>
-          <h2 class="section-title">Backend systems people trust with their money.</h2>
+          <p class="kicker">Selected work</p>
+          <h2>Things I built</h2>
+          <p class="lead">Production platforms I designed and built end-to-end: API, admin dashboard, tests and documentation.</p>
         </div>
 
-        <div class="about-grid">
-          <div class="about-text reveal">
-            <p>
-              I'm a backend software engineer based in Cairo with <strong>3+ years</strong> of building production Laravel systems.
-              Most of my work lives where money moves: <strong>payment gateways, wallets, payouts, settlements, POS reconciliation</strong>
-              and merchant back-offices — for FinTech products in Egypt and enterprise platforms for clients in Saudi Arabia.
-            </p>
-            <p>
-              I care about the unglamorous parts that keep systems trustworthy: idempotent webhooks, signed callbacks, audit trails,
-              clean boundaries between services, and test suites that make refactoring safe. Every platform I ship comes with an
-              <strong>admin dashboard, automated tests and published API documentation</strong>. I also mentor developers and lead code reviews.
-            </p>
-            <p>
-              I work <strong>AI-first</strong> — Claude Code and Cursor running spec-driven agent workflows against written architecture rules —
-              which lets me deliver full platforms in weeks without lowering the review bar.
-            </p>
-          </div>
+        <div class="featured">
+          <article class="feature reveal" id="p-paygate">
+            <div class="feature-fig" data-fig="tile-paygate"></div>
+            <div class="feature-body">
+              <p class="meta">FinTech · Payment gateway · EbePayment, Egypt</p>
+              <h3>PayGate: Payment Integration Platform</h3>
+              <p class="metric">10+ processors · one integration</p>
+              <p>A provider-agnostic payment gateway with a gateway API, merchant panel, admin and POS integration. Merchants and platforms integrate it once to get payment links, status checks, signed notifications, refunds and saved-card charges.</p>
+              <ul class="points">
+                <li>Purpose-bound HMAC-SHA256 signatures, signed notifications, transaction reconciliation</li>
+                <li>EBE POS machines connected to the platform, with a daily per-terminal POS and settlement sync</li>
+                <li>Card tokenization, refunds with balance holds, automatic expiry of stale payments</li>
+                <li>Merchant back-office: KYC, payouts, top-ups, payroll links, QR orders and school-fee invoicing</li>
+              </ul>
+              <p class="stack">Laravel 9/10 · HMAC-SHA256 · OpenAPI 3.1 · Postman · POS / TID-MID</p>
+              <p class="more"><a href="#paygate">The full case study is above ↑</a> · <a href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener">developer docs</a></p>
+            </div>
+          </article>
 
-          <dl class="facts reveal">
-            <div class="fact"><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
-            <div class="fact"><dt>Focus</dt><dd>Laravel · FinTech · APIs</dd></div>
-            <div class="fact"><dt>Experience</dt><dd>3+ years</dd></div>
-            <div class="fact"><dt>Education</dt><dd>B.Eng. Computer Eng., Al-Azhar</dd></div>
-            <div class="fact"><dt>Languages</dt><dd>Arabic · English</dd></div>
-            <div class="fact"><dt>Work mode</dt><dd>Remote · On-site</dd></div>
-          </dl>
+          <article class="feature reveal" id="p-superapp">
+            <div class="feature-fig" data-fig="tile-superapp"></div>
+            <div class="feature-body">
+              <p class="meta">FinTech · Super-app · AlohaDot, Egypt</p>
+              <h3>FinTech &amp; Social Super-App</h3>
+              <p class="metric">11K+ users · 1K+ merchants · 8K+ transactions</p>
+              <p>The backend of a consumer super-app that combines a wallet, online payments, chat, merchant stores and a social feed, plus the admin back-office and the merchant panel that run on top of it.</p>
+              <ul class="points">
+                <li>Gateways: Paymob (Card &amp; Apple Pay), Fawry, Kashier, InstaPay, PayTabs, bank &amp; e-wallet rails</li>
+                <li>Wallets, top-ups, cash-outs, commissions and scheduled settlement jobs</li>
+                <li>Merchant onboarding with KYC, contracts and verification; restaurant &amp; school POS with QR ordering</li>
+                <li>Real-time chat, presence and live order updates over WebSockets and Firebase</li>
+              </ul>
+              <p class="stack">Laravel · Passport · WebSockets · Firebase · Modules · MySQL</p>
+              <p class="more"><a href="https://alohadot.com/en" target="_blank" rel="noopener">alohadot.com →</a></p>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="p-ride">
+            <div class="feature-fig" data-fig="tile-ride"></div>
+            <div class="feature-body">
+              <p class="meta">Mobility · Multi-country · oneLymo</p>
+              <h3>Ride-Hailing &amp; Delivery Platform</h3>
+              <p class="metric">800+ routes · 6 gateways</p>
+              <p>Passenger, driver, fleet-owner and dispatcher apps for taxi and goods delivery.</p>
+              <ul class="points">
+                <li>Zone-based and surge pricing, live dispatch and SOS</li>
+                <li>No-token hosted checkout with HMAC-signed notifications, so card data never touches the servers</li>
+                <li>Tri-party wallets, promo engine and fleet shift reports</li>
+              </ul>
+              <p class="stack">Laravel · Multi-tenancy · Geo · Stripe</p>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="p-rosca">
+            <div class="feature-fig" data-fig="tile-rosca"></div>
+            <div class="feature-body">
+              <p class="meta">FinTech · Saudi Arabia</p>
+              <h3>Digital Savings-Groups (ROSCA) Platform</h3>
+              <p class="metric">520+ automated tests</p>
+              <p>Rotating savings groups made digital: members join groups, pay monthly installments and receive payouts in turn.</p>
+              <ul class="points">
+                <li>Eligibility checks and trust scoring</li>
+                <li>Group lifecycle, cycles, installments and payout scheduling</li>
+                <li>Commission lock, disputes, versioned terms and audit logs</li>
+              </ul>
+              <p class="stack">Laravel 11 · Queues · Sentry · Excel</p>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="p-clinics">
+            <div class="feature-fig" data-fig="tile-clinics"></div>
+            <div class="feature-body">
+              <p class="meta">Healthcare · SaaS · <span class="wip">in progress</span></p>
+              <h3>Clinics – Clinic Management SaaS</h3>
+              <p class="metric">Laravel 13 · 550+ tests</p>
+              <p>Reception, queues, visits, prescriptions and patient records for multi-specialty clinics, with a patient PWA, now being built into a multi-tenant SaaS with clinics and branches.</p>
+              <ul class="points">
+                <li>Prescription builder over ~27,600 Egyptian drugs with allergy alerts by active ingredient and drug family</li>
+                <li>National-ID parsing and Arabic-tolerant patient search</li>
+                <li>Daily accounts with doctor revenue shares, A5 printing and WhatsApp sharing</li>
+                <li>Patient PWA with chat and pre-visit complaints</li>
+              </ul>
+              <p class="stack">Laravel 13 · Livewire 4 · Multi-tenancy · mPDF · PWA</p>
+            </div>
+          </article>
+
+          <article class="feature reveal" id="p-tawazun">
+            <div class="feature-fig" data-fig="tile-tawazun"></div>
+            <div class="feature-body">
+              <p class="meta">Accounting · SaaS · <span class="wip">in progress</span></p>
+              <h3>Tawazun – Accounting SaaS</h3>
+              <p class="metric">800+ tests · 175 routes</p>
+              <p>A multi-tenant accounting platform for Egyptian businesses: general ledger, inventory, sales, purchasing and treasury, with Egyptian tax rules built in.</p>
+              <ul class="points">
+                <li>Double-entry general ledger with a 140-account chart of accounts</li>
+                <li>Inventory and warehouses with a shared barcode catalog</li>
+                <li>Sales, purchasing and treasury with VAT and withholding tax; A4 and 80 mm invoices</li>
+                <li>Tenant isolation with PostgreSQL row-level security; offline POS and Egyptian e-invoicing next</li>
+              </ul>
+              <p class="stack">Laravel 13 · React · TypeScript · Inertia · PostgreSQL</p>
+            </div>
+          </article>
         </div>
 
-        <div class="principles">
-          <div class="principle reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div>
-            <h3>Money-safe by design</h3>
-            <p>Idempotent webhooks, HMAC-SHA256 signing, server-side card tokenization and full audit trails — card data never touches app servers.</p>
-          </div>
-          <div class="principle reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></div>
-            <h3>Clean, tested architecture</h3>
-            <p>Repository + Service + DTO + Enums across every product, with 70–310 automated tests per platform and published API docs.</p>
-          </div>
-          <div class="principle reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg></div>
-            <h3>AI-first delivery</h3>
-            <p>Spec-driven work with AI agents against written architecture constitutions — full platforms in weeks, same review standards.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS ============ -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">skills</span>
-          <h2 class="section-title">Technical toolkit</h2>
-          <p class="section-lead">Everything here is in production code across my projects, from payment gateways and POS reconciliation to tests, docs and deployment.</p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg></div>
-              <h3>Backend &amp; Laravel Ecosystem</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">PHP 8.x</li><li class="chip chip-accent">Laravel 8 → 13</li><li class="chip chip-accent">Eloquent ORM</li>
-              <li class="chip">Livewire 2/3</li><li class="chip">Blade</li><li class="chip">Sanctum</li><li class="chip">Passport (OAuth2)</li>
-              <li class="chip">JWT Auth</li><li class="chip">Fortify &amp; Socialite</li><li class="chip">Laravel Modules</li>
-              <li class="chip">Spatie Permission</li><li class="chip">Spatie Translatable</li><li class="chip">Filament</li>
-              <li class="chip">Telescope</li><li class="chip">Pint</li><li class="chip">Sail</li><li class="chip">Composer</li>
+        <h3 class="sub-head reveal">More work</h3>
+        <div class="more-grid">
+          <article class="card reveal">
+            <p class="meta">Enterprise · Saudi Arabia</p>
+            <h4>Enterprise E-Permit &amp; Gate Access System</h4>
+            <p class="metric">420+ routes · 830+ tests</p>
+            <p>Permit requests for large compounds, issued as QR-signed PDFs and verified instantly by gate officers.</p>
+            <ul class="points">
+              <li>~10 permit types with multi-department approval workflows</li>
+              <li>Gate-officer app: QR scan, verification logs and shifts</li>
+              <li>Appointments, unit-handover inspections and a full audit trail</li>
             </ul>
+            <p class="stack">Laravel 11 · QR Codes · DomPDF · Firebase</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-card"/></svg></div>
-              <h3>Payment Gateways</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Paymob (Card &amp; Apple Pay)</li><li class="chip chip-accent">Fawry</li><li class="chip">Kashier</li>
-              <li class="chip">InstaPay</li><li class="chip">PayTabs</li><li class="chip">EastPay</li><li class="chip">Banque Misr</li>
-              <li class="chip">Bank Al Ahly (NBE)</li><li class="chip chip-accent">MyFatoorah</li><li class="chip">HyperPay</li>
-              <li class="chip">Telr</li><li class="chip">ClickPay</li><li class="chip">Al Rajhi Bank</li><li class="chip">Stripe</li>
-              <li class="chip">Braintree</li><li class="chip">PayPal</li><li class="chip">Razorpay</li><li class="chip">Cashfree</li>
-              <li class="chip">Thawani</li><li class="chip">Khalti</li><li class="chip">Mobile Carrier Billing</li>
+          <article class="card reveal">
+            <p class="meta">Healthcare · Saudi Arabia</p>
+            <h4>Clinics &amp; Appointments Platform</h4>
+            <p class="metric">300+ routes · 660+ tests</p>
+            <p>Patients find doctors and book; clinics manage doctors, schedules, subscriptions and in-app ads.</p>
+            <ul class="points">
+              <li>Availability rules and emergency unavailability with re-booking</li>
+              <li>External-calendar sync to block double booking</li>
+              <li>Payment holds, refunds, Odoo invoicing and provider settlements</li>
             </ul>
+            <p class="stack">Laravel 11 · MyFatoorah · Google Calendar · Odoo</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-wallet"/></svg></div>
-              <h3>FinTech Domain</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Payment Links &amp; Hosted Checkout</li><li class="chip chip-accent">Wallets, Payouts &amp; Settlements</li>
-              <li class="chip">POS Terminals (TID/MID)</li><li class="chip">Reconciliation</li><li class="chip">Escrow &amp; Payment Holds</li>
-              <li class="chip">Refunds &amp; Balance Holds</li><li class="chip">Card Tokenization</li><li class="chip">Merchant Onboarding &amp; KYC</li>
-              <li class="chip">Commissions &amp; Fees</li><li class="chip">Payroll Disbursements</li><li class="chip">ROSCA / Savings Groups</li>
-              <li class="chip">Subscriptions &amp; Billing</li><li class="chip">Coupons, Loyalty &amp; Referrals</li><li class="chip">VAT &amp; E-Invoicing</li>
+          <article class="card reveal">
+            <p class="meta">Service center · Saudi Arabia</p>
+            <h4>Motorcycle Service Center Platform</h4>
+            <p class="metric">840+ automated tests</p>
+            <p>Customer and technician apps for a motorcycle service center, from van pickup to invoice.</p>
+            <ul class="points">
+              <li>Maintenance bookings, parts quotations with negotiation, VAT-snapshot invoicing</li>
+              <li>Store checkout, parking subscriptions, classifieds and loyalty</li>
+              <li>Real-time chat over Laravel + Node.js Socket.IO</li>
             </ul>
+            <p class="stack">Laravel 11 · Socket.IO · MyFatoorah</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></div>
-              <h3>Architecture &amp; Patterns</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">REST API Design &amp; Versioning</li><li class="chip chip-accent">Clean Architecture &amp; SOLID</li>
-              <li class="chip">Repository Pattern</li><li class="chip">Service Layer &amp; DTOs</li><li class="chip">Enums &amp; State Machines</li>
-              <li class="chip">Domain Events &amp; Outbox</li><li class="chip">Strategy &amp; Factory (gateways)</li><li class="chip">Modular Monolith</li>
-              <li class="chip">Multi-Guard Auth</li><li class="chip">RBAC &amp; Policies</li><li class="chip">Multi-Tenancy</li>
-              <li class="chip">Form Requests &amp; API Resources</li><li class="chip">Observers &amp; Listeners</li>
+          <article class="card reveal">
+            <p class="meta">Marketplace · Saudi Arabia</p>
+            <h4>Digital Services Brokerage Marketplace</h4>
+            <p class="metric">910+ automated tests</p>
+            <p>Sellers list digital subscriptions and services; buyer funds are held until delivery is confirmed.</p>
+            <ul class="points">
+              <li>Escrow-style offer → order lifecycle with delivery proofs</li>
+              <li>Dispute resolution with evidence and admin decisions</li>
+              <li>Seller onboarding, wallet settlements and bank-account change approvals</li>
             </ul>
+            <p class="stack">Laravel 11 · VAT · DomPDF</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-database"/></svg></div>
-              <h3>Data, Queues &amp; Performance</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">MySQL</li><li class="chip chip-accent">PostgreSQL</li><li class="chip chip-accent">Redis</li><li class="chip">Database Design</li>
-              <li class="chip">Indexing &amp; Query Optimization</li><li class="chip">Transactions &amp; Row Locking</li><li class="chip">Idempotency Keys</li>
-              <li class="chip">Queues &amp; Jobs</li><li class="chip">Task Scheduling (Cron)</li><li class="chip">Caching</li>
-              <li class="chip">Rate Limiting</li><li class="chip">MySQL Spatial &amp; Geohash</li><li class="chip">Automated Backups</li>
+          <article class="card reveal">
+            <p class="meta">Marketplace · Saudi Arabia</p>
+            <h4>Home-Services Marketplace</h4>
+            <p class="metric">Laravel 13 · versioned API v1</p>
+            <p>On-demand and scheduled technician jobs, from quote to warranty, with Flutter customer and provider apps.</p>
+            <ul class="points">
+              <li>Job routing to eligible providers by specialty and region</li>
+              <li>Live location and ETA, proof of completion, invoices and warranty claims</li>
+              <li>Outbox &amp; domain events, idempotency keys; Arabic, English and Urdu</li>
             </ul>
+            <p class="stack">Laravel 13 · PHP 8.3 · MyFatoorah</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div>
-              <h3>Security</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">HMAC-SHA256 Signing</li><li class="chip chip-accent">Webhook Verification</li><li class="chip">No-Token Hosted Checkout</li>
-              <li class="chip">OTP &amp; Brute-Force Protection</li><li class="chip">API Keys &amp; App-Version Enforcement</li><li class="chip">IP Whitelisting</li>
-              <li class="chip">Encryption at Rest</li><li class="chip">File Scanning (ClamAV)</li><li class="chip">SQL-Injection Hardening</li>
-              <li class="chip">Audit Trails</li><li class="chip">Security Middleware</li>
+          <article class="card reveal">
+            <p class="meta">Logistics · Saudi Arabia</p>
+            <h4>Logistics &amp; Warehousing Marketplace</h4>
+            <p class="metric">4 user guards · 630+ tests</p>
+            <p>Clients find warehousing and logistics providers, request quotes and sign contracts. One backend for three frontends.</p>
+            <ul class="points">
+              <li>Quote requests with line items, contracts and engagement stages</li>
+              <li>Provider subscriptions with PDF invoices and discount codes</li>
+              <li>Affiliate marketers: referral tracking, commission engine and withdrawals</li>
             </ul>
+            <p class="stack">Laravel 11 · mPDF · Web Push</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-radio"/></svg></div>
-              <h3>Real-Time &amp; Messaging</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Laravel WebSockets</li><li class="chip">Pusher &amp; Laravel Echo</li><li class="chip">Broadcasting</li>
-              <li class="chip chip-accent">Node.js · Express · Socket.IO</li><li class="chip">Firebase Cloud Messaging</li><li class="chip">Web Push (VAPID)</li>
-              <li class="chip">SMS: Unifonic, Msegat, 4jawaly, Yamamah, Cequens, Twilio</li><li class="chip">WhatsApp OTP</li>
-              <li class="chip">SendGrid &amp; SMTP</li><li class="chip">Chat (text, image, voice)</li>
+          <article class="card reveal">
+            <p class="meta">Marketplace · Saudi Arabia</p>
+            <h4>Auto Spare-Parts Marketplace</h4>
+            <p class="metric">1,190 automated tests</p>
+            <p>Customers post part requests by city and car; approved providers compete with offers.</p>
+            <ul class="points">
+              <li>Requests → offers → deal flow with order timeline</li>
+              <li>Commission tracking, settlements and bank-transfer receipts</li>
+              <li>Chat, bulk messaging, wallet, loyalty points and referrals</li>
             </ul>
+            <p class="stack">Laravel 11 · WhatsApp OTP · MyFatoorah</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></div>
-              <h3>Third-Party Integrations</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Odoo ERP</li><li class="chip">ZATCA E-Invoicing</li><li class="chip chip-accent">Google Calendar Sync</li>
-              <li class="chip">Google Maps &amp; Geo-Zoning</li><li class="chip">AWS S3</li><li class="chip">Social Login (Google / Apple)</li>
-              <li class="chip">Deep Links</li><li class="chip">Partner Booking APIs</li><li class="chip">Bank &amp; E-Wallet APIs</li>
+          <article class="card reveal">
+            <p class="meta">EdTech · Saudi Arabia · <span class="wip">in progress</span></p>
+            <h4>Medical Licensing Exam-Prep Platform</h4>
+            <p class="metric">160+ tests in the first 2 weeks</p>
+            <p>Exam preparation for health practitioners sitting Saudi licensing exams.</p>
+            <ul class="points">
+              <li>Placement tests, practice drills and full simulation exams</li>
+              <li>Study plans with readiness and performance levels</li>
+              <li>Subscription packages, trials and coupons</li>
             </ul>
+            <p class="stack">Laravel 11 · MyFatoorah</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg></div>
-              <h3>Documents, Files &amp; i18n</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Laravel Excel</li><li class="chip">PhpSpreadsheet</li><li class="chip chip-accent">DomPDF &amp; mPDF (Arabic RTL)</li>
-              <li class="chip">PhpWord</li><li class="chip">QR Codes</li><li class="chip">Barcodes</li><li class="chip">Intervention Image</li>
-              <li class="chip">Bulk Import / Export</li><li class="chip">i18n: Arabic, English, Urdu</li>
+          <article class="card reveal">
+            <p class="meta">Community · Personal</p>
+            <h4>Quran Competition Platform</h4>
+            <p class="metric">Used at a live event · 29 test files</p>
+            <p>Registration, evaluation and results for a regional Quran memorization competition.</p>
+            <ul class="points">
+              <li>National-ID registration with level eligibility</li>
+              <li>PDF certificates, evaluation forms and Excel reports</li>
+              <li>Audit logs, daily backups and private access links</li>
             </ul>
+            <p class="stack">Laravel · Tailwind · mPDF</p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></div>
-              <h3>Testing &amp; Observability</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">PHPUnit (Feature &amp; Unit)</li><li class="chip chip-accent">5,900+ tests written</li><li class="chip">Mockery</li>
-              <li class="chip">HTTP / Queue / Event Fakes</li><li class="chip">Model Factories</li><li class="chip">Laravel Pint</li>
-              <li class="chip">Telescope</li><li class="chip">Sentry</li><li class="chip">Debugbar</li><li class="chip">Structured Logging</li>
+          <article class="card reveal">
+            <p class="meta">Non-profit · Open source</p>
+            <h4>Al-Salam Charity Management System</h4>
+            <p class="metric">Full-stack · RTL public site</p>
+            <p>Donations, beneficiaries and aid distribution for a charity, with a public Arabic website.</p>
+            <ul class="points">
+              <li>RBAC, analytics dashboards and import/export pipelines</li>
+              <li>Bulk printing of barcode beneficiary cards</li>
+              <li>Repository + Service layers on Laravel 12</li>
             </ul>
+            <p class="stack">Laravel 12 · Spatie Permission · Bootstrap 5</p>
+            <p class="more"><a href="https://github.com/abdallahGhorap1212/al-salam-charity" target="_blank" rel="noopener">Source on GitHub →</a></p>
           </article>
 
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-terminal"/></svg></div>
-              <h3>DevOps &amp; API Docs</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Linux Servers</li><li class="chip">Nginx / Apache</li><li class="chip">Docker &amp; Sail</li>
-              <li class="chip chip-accent">AWS</li><li class="chip">Azure</li><li class="chip">Deployment Runbooks</li><li class="chip">Git &amp; Code Review</li><li class="chip">CI/CD</li>
-              <li class="chip chip-accent">OpenAPI 3.1 / Swagger</li><li class="chip">Scramble</li><li class="chip">Scribe</li><li class="chip">LaRecipe</li>
-              <li class="chip">Postman</li><li class="chip">Apidog</li>
+          <article class="card reveal">
+            <p class="meta">Gaming · Production</p>
+            <h4>Insta Games Platform</h4>
+            <p class="metric">Carrier billing · production</p>
+            <p>A high-traffic HTML5 games portal monetized through mobile-carrier subscriptions.</p>
+            <ul class="points">
+              <li>SMS / PIN subscription activation and cancellation</li>
+              <li>Timed trial access and one-day access links</li>
+              <li>Billing callbacks and a daily summary dashboard (EN/AR)</li>
             </ul>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg></div>
-              <h3>AI-Assisted Engineering</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-accent">Claude Code</li><li class="chip chip-accent">Cursor</li><li class="chip">Codex</li><li class="chip">Laravel Boost</li>
-              <li class="chip">Spec-Driven Development</li><li class="chip">CLAUDE.md / AGENTS.md Rulebooks</li><li class="chip">Architecture Constitutions</li>
-              <li class="chip">AI-Generated Tests &amp; Docs</li><li class="chip">AI Code Review</li><li class="chip">Prompt Engineering</li><li class="chip">Figma-to-Code</li>
-            </ul>
-          </article>
-
-          <article class="skill-card skill-card-wide reveal">
-            <div class="skill-card-head">
-              <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg></div>
-              <h3>Frontend (supporting)</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip">JavaScript</li><li class="chip">Tailwind CSS</li><li class="chip">Bootstrap 5</li><li class="chip">jQuery</li>
-              <li class="chip">Vue 3 + Inertia</li><li class="chip">Vite</li><li class="chip">Laravel Mix</li><li class="chip">ApexCharts</li>
-              <li class="chip">Admin Dashboards</li><li class="chip">PWA</li>
-            </ul>
+            <p class="stack">Laravel · Sanctum · REST</p>
+            <p class="more"><a href="https://instagames.me/" target="_blank" rel="noopener">instagames.me →</a></p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============ EXPERIENCE ============ -->
-    <section class="section section-alt" id="experience">
-      <div class="container">
+    <section class="section" id="experience">
+      <div class="wrap">
         <div class="section-head reveal">
-          <span class="eyebrow">experience</span>
-          <h2 class="section-title">Where I've shipped</h2>
-          <p class="section-lead">From FinTech super-apps in Cairo to enterprise platforms in Saudi Arabia.</p>
+          <p class="kicker">Experience</p>
+          <h2>Where I've shipped</h2>
+          <p class="lead">From FinTech super-apps in Cairo to enterprise platforms in Saudi Arabia.</p>
         </div>
 
         <ol class="timeline">
-          <li class="job is-current reveal">
-            <div class="job-card">
-              <div class="job-head">
-                <h3 class="job-title">Backend Developer · <span class="job-company">Awamer Alshabaka – AAIT</span></h3>
-                <span class="job-dates">05/2026 — 12/2026</span>
-              </div>
-              <div class="job-meta"><span>Remote · Saudi Arabia</span><span class="badge">Current</span><span class="badge badge-amber">Contract</span></div>
-              <ul class="job-points">
-                <li>Built <strong>9 Laravel 11/13 platforms</strong> for Saudi enterprise and consumer clients — each end-to-end: REST API, admin dashboard, automated test suite and published API documentation.</li>
-                <li>Enforced one clean architecture (Repository + Service + DTO + Enums) across every product — ~100 service classes per platform and <strong>5,900+ automated tests</strong> in total.</li>
+          <li class="job reveal">
+            <div class="job-when"><span>05/2026 — 12/2026</span><em>Remote · Saudi Arabia</em><em class="tag">Contract</em></div>
+            <div class="job-what">
+              <h3>Backend Developer · Awamer Alshabaka – AAIT</h3>
+              <ul class="points">
+                <li>Built <strong>9 Laravel 11/13 platforms</strong> for Saudi enterprise and consumer clients, each end-to-end: REST API, admin dashboard, automated test suite and published API documentation.</li>
+                <li>Enforced one clean architecture (Repository + Service + DTO + Enums) across every product: ~100 service classes per platform and <strong>5,900+ automated tests</strong> in total.</li>
                 <li>Worked spec-first with AI agents (Claude Code, Cursor) against written architecture constitutions, cutting delivery of a full platform from <strong>months to weeks</strong> without loosening review standards.</li>
                 <li>Integrated MyFatoorah payments with webhooks and payment holds, Saudi SMS/OTP gateways, Firebase push, Odoo invoicing, Google Calendar sync and real-time chat over Node.js Socket.IO.</li>
               </ul>
-              <ul class="chips">
-                <li class="chip">ROSCA Savings Groups</li><li class="chip">E-Permits &amp; Gate Access</li><li class="chip">Clinic Bookings</li>
-                <li class="chip">Motorcycle Service Center</li><li class="chip">Services Brokerage</li><li class="chip">Home Services</li>
-                <li class="chip">Logistics Marketplace</li><li class="chip">Auto-Parts Marketplace</li><li class="chip">Exam Prep</li>
-              </ul>
+              <p class="stack">ROSCA Savings Groups · E-Permits &amp; Gate Access · Clinic Bookings · Motorcycle Service Center · Services Brokerage · Home Services · Logistics Marketplace · Auto-Parts Marketplace · Exam Prep</p>
             </div>
           </li>
 
-          <li class="job is-current reveal">
-            <div class="job-card">
-              <div class="job-head">
-                <h3 class="job-title">Backend Developer · <span class="job-company"><a href="https://ebepayment.com" target="_blank" rel="noopener">PayGate · EbePayment</a></span></h3>
-                <span class="job-dates">04/2026 — Present</span>
-              </div>
-              <div class="job-meta"><span>Cairo, Egypt · AlohaDot and PayGate are one company</span><span class="badge">Current</span><span class="badge badge-amber">FinTech</span></div>
-              <ul class="job-points">
-                <li>Building <strong>PayGate</strong>, EbePayment's payment-integration platform. Merchants and platforms integrate once with a signed REST API to create payment links, receive webhooks, check status, refund and charge saved cards (<a class="job-company" href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener">API docs</a>).</li>
-                <li>Built a provider-agnostic gateway layer that puts <strong>10+ processors</strong> behind one service contract, with purpose-bound HMAC-SHA256 signatures, signed webhooks and transaction reconciliation.</li>
+          <li class="job reveal">
+            <div class="job-when"><span>04/2026 — Present</span><em>Cairo, Egypt</em><em class="tag">Current</em></div>
+            <div class="job-what">
+              <h3>Backend Developer · <a href="https://ebepayment.com" target="_blank" rel="noopener">PayGate · EbePayment</a></h3>
+              <p class="aside">AlohaDot and PayGate are one company.</p>
+              <ul class="points">
+                <li>Building <strong>PayGate</strong>, EbePayment's payment-integration platform. Merchants and platforms integrate once with a signed REST API to create payment links, receive notifications, check status, refund and charge saved cards (<a href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener">developer docs</a>).</li>
+                <li>Built a provider-agnostic gateway layer that puts <strong>10+ processors</strong> behind one service contract, with purpose-bound HMAC-SHA256 signatures, signed notifications and transaction reconciliation.</li>
                 <li>Integrating <strong>EBE POS machines</strong> with the platform: terminals registered by serial, TID and MID, and a daily per-terminal sync of POS and settlement transactions reconciled against PayGate records.</li>
                 <li>Shipped card tokenization, refunds with merchant balance holds, automatic expiry of stale payments and a guest checkout with phone-OTP identity and short, device-bound sessions.</li>
                 <li>Delivered the merchant back-office and admin: KYC, payouts, top-ups, payroll links for employees, QR orders and school-fee invoicing. Also wrote the public developer docs, with an OpenAPI spec and a Postman collection.</li>
@@ -546,15 +538,13 @@ $signature = <span class="t-key">hash_hmac</span>(<span class="t-str">'sha256'</
             </div>
           </li>
 
-          <li class="job is-current reveal">
-            <div class="job-card">
-              <div class="job-head">
-                <h3 class="job-title">Backend Developer · <span class="job-company"><a href="https://alohadot.com/en" target="_blank" rel="noopener">AlohaDot</a></span></h3>
-                <span class="job-dates">07/2024 — Present</span>
-              </div>
-              <div class="job-meta"><span>Cairo, Egypt · AlohaDot and PayGate are one company</span><span class="badge">Current</span><span class="badge badge-amber">FinTech</span></div>
-              <ul class="job-points">
-                <li>Spearheaded backend development for a production ecosystem serving <strong>11K+ users and 1K+ merchants</strong> — payments, transfers, chat, social posts, e-commerce and shipment tracking.</li>
+          <li class="job reveal">
+            <div class="job-when"><span>07/2024 — Present</span><em>Cairo, Egypt</em><em class="tag">Current</em></div>
+            <div class="job-what">
+              <h3>Backend Developer · <a href="https://alohadot.com/en" target="_blank" rel="noopener">AlohaDot</a></h3>
+              <p class="aside">AlohaDot and PayGate are one company.</p>
+              <ul class="points">
+                <li>Spearheaded backend development for a production ecosystem serving <strong>11K+ users and 1K+ merchants</strong>: payments, transfers, chat, social posts, e-commerce and shipment tracking.</li>
                 <li>Architected a secure payment gateway solution processing <strong>8K+ transactions</strong>, integrating Paymob, PayTabs, Fawry and Bank Al Ahly APIs.</li>
                 <li>Built RESTful APIs with middleware-driven security (API keys, app-version enforcement, OS validation) for reliable cross-platform clients.</li>
                 <li>Added real-time payments, messaging, orders and activity updates with WebSockets (Pusher) and Firebase notifications.</li>
@@ -564,44 +554,35 @@ $signature = <span class="t-key">hash_hmac</span>(<span class="t-str">'sha256'</
           </li>
 
           <li class="job reveal">
-            <div class="job-card">
-              <div class="job-head">
-                <h3 class="job-title">Backend Developer · <span class="job-company">oneLymo – AlohaDot Group</span></h3>
-                <span class="job-dates">12/2025 — 06/2026</span>
-              </div>
-              <div class="job-meta"><span>Remote</span><span class="badge badge-amber">Contract</span><span class="badge badge-amber">Mobility</span></div>
-              <ul class="job-points">
-                <li>Owned the backend of a multi-country ride-hailing and delivery platform — driver/fleet/owner onboarding with document verification, zone-based and surge pricing, live dispatch, SOS, promo engine and tri-party wallets across <strong>800+ routes</strong>.</li>
-                <li>Standardized 6 payment gateways — including Stripe, Braintree, Thawani, Cashfree and Khalti — on a no-token hosted-checkout model with HMAC-SHA256 signed webhooks, so card data never touched application servers.</li>
+            <div class="job-when"><span>12/2025 — 06/2026</span><em>Remote</em><em class="tag">Contract</em></div>
+            <div class="job-what">
+              <h3>Backend Developer · oneLymo – AlohaDot Group</h3>
+              <ul class="points">
+                <li>Owned the backend of a multi-country ride-hailing and delivery platform: driver/fleet/owner onboarding with document verification, zone-based and surge pricing, live dispatch, SOS, promo engine and tri-party wallets across <strong>800+ routes</strong>.</li>
+                <li>Standardized 6 payment gateways, including Stripe, Braintree, Thawani, Cashfree and Khalti, on a no-token hosted-checkout model with HMAC-SHA256 signed webhooks, so card data never touched application servers.</li>
                 <li>Hardened the platform with OTP, SQL-injection fixes, rotating API keys and rate limits, backed by 50+ test files for payments, fleet and trip lifecycle.</li>
               </ul>
             </div>
           </li>
 
           <li class="job reveal">
-            <div class="job-card">
-              <div class="job-head">
-                <h3 class="job-title">Backend Developer · <span class="job-company"><a href="https://flyallover.com/" target="_blank" rel="noopener">Fly All Over</a></span></h3>
-                <span class="job-dates">04/2025 — 02/2026</span>
-              </div>
-              <div class="job-meta"><span>USA · Part-time, Remote</span></div>
-              <ul class="job-points">
+            <div class="job-when"><span>04/2025 — 02/2026</span><em>USA · Part-time, Remote</em></div>
+            <div class="job-what">
+              <h3>Backend Developer · <a href="https://flyallover.com/" target="_blank" rel="noopener">Fly All Over</a></h3>
+              <ul class="points">
                 <li>Owned Laravel backend services supporting POS integrations and internal workflows across multiple business units.</li>
                 <li>Refactored and optimized 15+ REST APIs for shift management and sales &amp; expense reporting, improving response times by <strong>25%</strong>.</li>
-                <li>Powered high-traffic production sites including <a class="job-company" href="https://tnnewsonline.com/home" target="_blank" rel="noopener">TN News</a> and the <a class="job-company" href="https://www.egyconsulatela.com/en/home" target="_blank" rel="noopener">Egyptian Consulate</a> websites (New York &amp; Los Angeles).</li>
+                <li>Powered high-traffic production sites including <a href="https://tnnewsonline.com/home" target="_blank" rel="noopener">TN News</a> and the <a href="https://www.egyconsulatela.com/en/home" target="_blank" rel="noopener">Egyptian Consulate</a> websites (New York &amp; Los Angeles).</li>
                 <li>Introduced a SendGrid-powered service-notification system that cut service turnaround by <strong>~40%</strong> and unnecessary in-person visits by <strong>~50%</strong>.</li>
               </ul>
             </div>
           </li>
 
           <li class="job reveal">
-            <div class="job-card">
-              <div class="job-head">
-                <h3 class="job-title">PHP Web Developer · <span class="job-company">Egyptian Armed Forces (Military Service)</span></h3>
-                <span class="job-dates">07/2023 — 06/2024</span>
-              </div>
-              <div class="job-meta"><span>Cairo, Egypt</span></div>
-              <ul class="job-points">
+            <div class="job-when"><span>07/2023 — 06/2024</span><em>Cairo, Egypt</em></div>
+            <div class="job-what">
+              <h3>PHP Web Developer · Egyptian Armed Forces (Military Service)</h3>
+              <ul class="points">
                 <li>Implemented secure backend portals supporting internal operational systems across multiple departments.</li>
                 <li>Modernized databases and legacy PHP applications, improving query performance by <strong>20–30%</strong>.</li>
                 <li>Mentored 2–3 junior developers under strict deadlines and produced technical reports for leadership.</li>
@@ -612,392 +593,126 @@ $signature = <span class="t-key">hash_hmac</span>(<span class="t-str">'sha256'</
       </div>
     </section>
 
-    <!-- ============ PROJECTS ============ -->
-    <section class="section" id="projects">
-      <div class="container">
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="wrap">
         <div class="section-head reveal">
-          <span class="eyebrow">projects</span>
-          <h2 class="section-title">Selected work</h2>
-          <p class="section-lead">Production platforms I designed and built end-to-end — API, admin dashboard, tests and documentation.</p>
+          <p class="kicker">Skills</p>
+          <h2>Technical toolkit</h2>
+          <p class="lead">Everything here is in production code across my projects, from payment gateways and POS reconciliation to tests, docs and deployment. The ones I lean on most are in bold.</p>
         </div>
 
-        <div class="filters reveal" role="group" aria-label="Filter projects">
-          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All<span class="count"></span></button>
-          <button class="filter" type="button" data-filter="fintech" aria-pressed="false">FinTech &amp; Payments<span class="count"></span></button>
-          <button class="filter" type="button" data-filter="marketplace" aria-pressed="false">Marketplaces<span class="count"></span></button>
-          <button class="filter" type="button" data-filter="health" aria-pressed="false">Healthcare &amp; EdTech<span class="count"></span></button>
-          <button class="filter" type="button" data-filter="enterprise" aria-pressed="false">Enterprise &amp; Community<span class="count"></span></button>
-          <button class="filter" type="button" data-filter="mobility" aria-pressed="false">Mobility<span class="count"></span></button>
-          <button class="filter" type="button" data-filter="personal" aria-pressed="false">Personal / Open Source<span class="count"></span></button>
+        <dl class="skills">
+          <div class="skill reveal"><dt>Backend &amp; Laravel Ecosystem</dt><dd><b>PHP 8.x</b> · <b>Laravel 8 → 13</b> · <b>Eloquent ORM</b> · Livewire 2/3 · Blade · Sanctum · Passport (OAuth2) · JWT Auth · Fortify &amp; Socialite · Laravel Modules · Spatie Permission · Spatie Translatable · Filament · Telescope · Pint · Sail · Composer</dd></div>
+          <div class="skill reveal"><dt>Payment Gateways</dt><dd><b>Paymob (Card &amp; Apple Pay)</b> · <b>Fawry</b> · Kashier · InstaPay · PayTabs · EastPay · Banque Misr · Bank Al Ahly (NBE) · <b>MyFatoorah</b> · HyperPay · Telr · ClickPay · Al Rajhi Bank · Stripe · Braintree · PayPal · Razorpay · Cashfree · Thawani · Khalti · Mobile Carrier Billing</dd></div>
+          <div class="skill reveal"><dt>FinTech Domain</dt><dd><b>Payment Links &amp; Hosted Checkout</b> · <b>Wallets, Payouts &amp; Settlements</b> · POS Terminals (TID/MID) · Reconciliation · Escrow &amp; Payment Holds · Refunds &amp; Balance Holds · Card Tokenization · Merchant Onboarding &amp; KYC · Commissions &amp; Fees · Payroll Disbursements · ROSCA / Savings Groups · Subscriptions &amp; Billing · Coupons, Loyalty &amp; Referrals · VAT &amp; E-Invoicing</dd></div>
+          <div class="skill reveal"><dt>Architecture &amp; Patterns</dt><dd><b>REST API Design &amp; Versioning</b> · <b>Clean Architecture &amp; SOLID</b> · Repository Pattern · Service Layer &amp; DTOs · Enums &amp; State Machines · Domain Events &amp; Outbox · Strategy &amp; Factory (gateways) · Modular Monolith · Multi-Guard Auth · RBAC &amp; Policies · Multi-Tenancy · Form Requests &amp; API Resources · Observers &amp; Listeners</dd></div>
+          <div class="skill reveal"><dt>Data, Queues &amp; Performance</dt><dd><b>MySQL</b> · <b>PostgreSQL</b> · <b>Redis</b> · Database Design · Indexing &amp; Query Optimization · Transactions &amp; Row Locking · Idempotency Keys · Queues &amp; Jobs · Task Scheduling (Cron) · Caching · Rate Limiting · MySQL Spatial &amp; Geohash · Automated Backups</dd></div>
+          <div class="skill reveal"><dt>Security</dt><dd><b>HMAC-SHA256 Signing</b> · <b>Webhook Verification</b> · No-Token Hosted Checkout · OTP &amp; Brute-Force Protection · API Keys &amp; App-Version Enforcement · IP Whitelisting · Encryption at Rest · File Scanning (ClamAV) · SQL-Injection Hardening · Audit Trails · Security Middleware</dd></div>
+          <div class="skill reveal"><dt>Real-Time &amp; Messaging</dt><dd><b>Laravel WebSockets</b> · Pusher &amp; Laravel Echo · Broadcasting · <b>Node.js · Express · Socket.IO</b> · Firebase Cloud Messaging · Web Push (VAPID) · SMS: Unifonic, Msegat, 4jawaly, Yamamah, Cequens, Twilio · WhatsApp OTP · SendGrid &amp; SMTP · Chat (text, image, voice)</dd></div>
+          <div class="skill reveal"><dt>Third-Party Integrations</dt><dd><b>Odoo ERP</b> · ZATCA E-Invoicing · <b>Google Calendar Sync</b> · Google Maps &amp; Geo-Zoning · AWS S3 · Social Login (Google / Apple) · Deep Links · Partner Booking APIs · Bank &amp; E-Wallet APIs</dd></div>
+          <div class="skill reveal"><dt>Documents, Files &amp; i18n</dt><dd><b>Laravel Excel</b> · PhpSpreadsheet · <b>DomPDF &amp; mPDF (Arabic RTL)</b> · PhpWord · QR Codes · Barcodes · Intervention Image · Bulk Import / Export · i18n: Arabic, English, Urdu</dd></div>
+          <div class="skill reveal"><dt>Testing &amp; Observability</dt><dd><b>PHPUnit (Feature &amp; Unit)</b> · <b>5,900+ tests written</b> · Mockery · HTTP / Queue / Event Fakes · Model Factories · Laravel Pint · Telescope · Sentry · Debugbar · Structured Logging</dd></div>
+          <div class="skill reveal"><dt>DevOps &amp; API Docs</dt><dd><b>Linux Servers</b> · Nginx / Apache · Docker &amp; Sail · <b>AWS</b> · Azure · Deployment Runbooks · Git &amp; Code Review · CI/CD · <b>OpenAPI 3.1 / Swagger</b> · Scramble · Scribe · LaRecipe · Postman · Apidog</dd></div>
+          <div class="skill reveal"><dt>AI-Assisted Engineering</dt><dd><b>Claude Code</b> · <b>Cursor</b> · Codex · Laravel Boost · Spec-Driven Development · CLAUDE.md / AGENTS.md Rulebooks · Architecture Constitutions · AI Code Review · Prompt Engineering · Figma-to-Code</dd></div>
+          <div class="skill reveal"><dt>Frontend (supporting)</dt><dd>JavaScript · Tailwind CSS · Bootstrap 5 · jQuery · Vue 3 + Inertia · Vite · Laravel Mix · ApexCharts · Admin Dashboards · PWA</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="kicker">About</p>
+          <h2>Backend systems people trust with their money.</h2>
+          <div class="prose">
+            <p>I'm a backend software engineer based in Cairo with <strong>3+ years</strong> of building production Laravel systems. Most of my work lives where money moves: <strong>payment gateways, wallets, payouts, settlements, POS reconciliation</strong> and merchant back-offices, for FinTech products in Egypt and enterprise platforms for clients in Saudi Arabia.</p>
+            <p>I care about the unglamorous parts that keep systems trustworthy: idempotent webhooks, signed callbacks, audit trails, clean boundaries between services, and test suites that make refactoring safe. Every platform I ship comes with an <strong>admin dashboard, automated tests and published API documentation</strong>. I also mentor developers and lead code reviews.</p>
+          </div>
         </div>
-
-        <div class="projects-grid">
-          <!-- ===== FinTech ===== -->
-          <article class="project is-featured reveal" data-cat="fintech">
-            <div class="project-top">
-              <span class="project-type">FinTech · Super-app</span>
-              <div class="project-links">
-                <a href="https://alohadot.com/en" target="_blank" rel="noopener" aria-label="Visit the AlohaDot website"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-              </div>
-            </div>
-            <h3>FinTech &amp; Social Super-App</h3>
-            <div class="project-client">AlohaDot · Egypt · API + admin + merchant panel</div>
-            <span class="project-metric">11K+ users · 1K+ merchants · 8K+ transactions</span>
-            <p>The backend of a consumer super-app that combines a wallet, online payments, chat, merchant stores and a social feed — plus the admin back-office and the merchant panel that run on top of it.</p>
-            <ul class="project-features">
-              <li>Gateways: Paymob (Card &amp; Apple Pay), Fawry, Kashier, InstaPay, PayTabs, bank &amp; e-wallet rails</li>
-              <li>Wallets, top-ups, cash-outs, commissions and scheduled settlement jobs</li>
-              <li>Merchant onboarding with KYC, contracts and verification; restaurant &amp; school POS with QR ordering</li>
-              <li>Real-time chat, presence and live order updates over WebSockets and Firebase</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel</li><li class="chip">Passport</li><li class="chip">WebSockets</li><li class="chip">Firebase</li><li class="chip">Modules</li><li class="chip">MySQL</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="fintech">
-            <div class="project-top"><span class="project-type">FinTech · KSA</span></div>
-            <h3>Digital Savings-Groups (ROSCA) Platform</h3>
-            <span class="project-metric">520+ automated tests</span>
-            <p>Rotating savings groups made digital: members join groups, pay monthly installments and receive payouts in turn.</p>
-            <ul class="project-features">
-              <li>Eligibility checks and trust scoring</li>
-              <li>Group lifecycle, cycles, installments and payout scheduling</li>
-              <li>Commission lock, disputes, versioned terms and audit logs</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">Queues</li><li class="chip">Sentry</li><li class="chip">Excel</li></ul>
-          </article>
-
-          <article class="project is-featured reveal" data-cat="fintech">
-            <div class="project-top">
-              <span class="project-type">FinTech · Payment gateway</span>
-              <div class="project-links">
-                <a href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener" aria-label="PayGate API documentation"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></a>
-                <a href="https://ebepayment.com" target="_blank" rel="noopener" aria-label="Visit EbePayment"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-              </div>
-            </div>
-            <h3>PayGate: Payment Integration Platform</h3>
-            <div class="project-client">EbePayment · Egypt · gateway API + merchant panel + admin + POS</div>
-            <span class="project-metric">10+ processors · one signed API</span>
-            <p>A provider-agnostic payment gateway. Merchants and platforms integrate it once to get payment links, status checks, webhooks, refunds and saved-card charges. Public developer docs are at <a class="job-company" href="https://docs.ebepayment.com/welcome" target="_blank" rel="noopener">docs.ebepayment.com</a>.</p>
-            <ul class="project-features">
-              <li>Purpose-bound HMAC-SHA256 signatures, signed webhooks, transaction reconciliation</li>
-              <li>EBE POS machines connected to the platform, with a daily per-terminal POS and settlement sync</li>
-              <li>Card tokenization, refunds with balance holds, automatic expiry of stale payments</li>
-              <li>Merchant back-office: KYC, payouts, top-ups, payroll links, QR orders and school-fee invoicing</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 9/10</li><li class="chip">HMAC-SHA256</li><li class="chip">OpenAPI 3.1</li><li class="chip">Postman</li><li class="chip">POS / TID-MID</li></ul>
-          </article>
-
-          <!-- ===== Enterprise / Healthcare ===== -->
-          <article class="project reveal" data-cat="enterprise">
-            <div class="project-top"><span class="project-type">Enterprise · KSA</span></div>
-            <h3>Enterprise E-Permit &amp; Gate Access System</h3>
-            <span class="project-metric">420+ routes · 830+ tests</span>
-            <p>Permit requests for large compounds, issued as QR-signed PDFs and verified instantly by gate officers.</p>
-            <ul class="project-features">
-              <li>~10 permit types with multi-department approval workflows</li>
-              <li>Gate-officer app: QR scan, verification logs and shifts</li>
-              <li>Appointments, unit-handover inspections and a full audit trail</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">QR Codes</li><li class="chip">DomPDF</li><li class="chip">Firebase</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="health">
-            <div class="project-top"><span class="project-type">Healthcare · KSA</span></div>
-            <h3>Clinics &amp; Appointments Platform</h3>
-            <span class="project-metric">300+ routes · 660+ tests</span>
-            <p>Patients find doctors and book; clinics manage doctors, schedules, subscriptions and in-app ads.</p>
-            <ul class="project-features">
-              <li>Availability rules and emergency unavailability with re-booking</li>
-              <li>External-calendar sync to block double booking</li>
-              <li>Payment holds, refunds, Odoo invoicing and provider settlements</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">MyFatoorah</li><li class="chip">Google Calendar</li><li class="chip">Odoo</li></ul>
-          </article>
-
-          <!-- ===== Marketplaces ===== -->
-          <article class="project reveal" data-cat="marketplace mobility">
-            <div class="project-top"><span class="project-type">Service center · KSA</span></div>
-            <h3>Motorcycle Service Center Platform</h3>
-            <span class="project-metric">840+ automated tests</span>
-            <p>Customer and technician apps for a motorcycle service center — from van pickup to invoice.</p>
-            <ul class="project-features">
-              <li>Maintenance bookings, parts quotations with negotiation, VAT-snapshot invoicing</li>
-              <li>Store checkout, parking subscriptions, classifieds and loyalty</li>
-              <li>Real-time chat over Laravel + Node.js Socket.IO</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">Socket.IO</li><li class="chip">MyFatoorah</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="marketplace fintech">
-            <div class="project-top"><span class="project-type">Marketplace · KSA</span></div>
-            <h3>Digital Services Brokerage Marketplace</h3>
-            <span class="project-metric">910+ automated tests</span>
-            <p>Sellers list digital subscriptions and services; buyer funds are held until delivery is confirmed.</p>
-            <ul class="project-features">
-              <li>Escrow-style offer → order lifecycle with delivery proofs</li>
-              <li>Dispute resolution with evidence and admin decisions</li>
-              <li>Seller onboarding, wallet settlements and bank-account change approvals</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">VAT</li><li class="chip">DomPDF</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="marketplace">
-            <div class="project-top"><span class="project-type">Marketplace · KSA</span></div>
-            <h3>Home-Services Marketplace</h3>
-            <span class="project-metric">Laravel 13 · versioned API v1</span>
-            <p>On-demand and scheduled technician jobs, from quote to warranty, with Flutter customer and provider apps.</p>
-            <ul class="project-features">
-              <li>Job routing to eligible providers by specialty and region</li>
-              <li>Live location and ETA, proof of completion, invoices and warranty claims</li>
-              <li>Outbox &amp; domain events, idempotency keys; Arabic, English and Urdu</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 13</li><li class="chip">PHP 8.3</li><li class="chip">MyFatoorah</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="marketplace">
-            <div class="project-top"><span class="project-type">Logistics · KSA</span></div>
-            <h3>Logistics &amp; Warehousing Marketplace</h3>
-            <span class="project-metric">4 user guards · 630+ tests</span>
-            <p>Clients find warehousing and logistics providers, request quotes and sign contracts — one backend for three frontends.</p>
-            <ul class="project-features">
-              <li>Quote requests with line items, contracts and engagement stages</li>
-              <li>Provider subscriptions with PDF invoices and discount codes</li>
-              <li>Affiliate marketers: referral tracking, commission engine and withdrawals</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">mPDF</li><li class="chip">Web Push</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="marketplace mobility">
-            <div class="project-top"><span class="project-type">Marketplace · KSA</span></div>
-            <h3>Auto Spare-Parts Marketplace</h3>
-            <span class="project-metric">1,190 automated tests</span>
-            <p>Customers post part requests by city and car; approved providers compete with offers.</p>
-            <ul class="project-features">
-              <li>Requests → offers → deal flow with order timeline</li>
-              <li>Commission tracking, settlements and bank-transfer receipts</li>
-              <li>Chat, bulk messaging, wallet, loyalty points and referrals</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">WhatsApp OTP</li><li class="chip">MyFatoorah</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="health">
-            <div class="project-top"><span class="project-type">EdTech · KSA</span><span class="badge badge-amber">In progress</span></div>
-            <h3>Medical Licensing Exam-Prep Platform</h3>
-            <span class="project-metric">160+ tests in the first 2 weeks</span>
-            <p>Exam preparation for health practitioners sitting Saudi licensing exams.</p>
-            <ul class="project-features">
-              <li>Placement tests, practice drills and full simulation exams</li>
-              <li>Study plans with readiness and performance levels</li>
-              <li>Subscription packages, trials and coupons</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 11</li><li class="chip">MyFatoorah</li></ul>
-          </article>
-
-          <!-- ===== Mobility ===== -->
-          <article class="project reveal" data-cat="mobility fintech">
-            <div class="project-top"><span class="project-type">Mobility · Multi-country</span></div>
-            <h3>Ride-Hailing &amp; Delivery Platform</h3>
-            <div class="project-client">oneLymo</div>
-            <span class="project-metric">800+ routes · 6 gateways</span>
-            <p>Passenger, driver, fleet-owner and dispatcher apps for taxi and goods delivery.</p>
-            <ul class="project-features">
-              <li>Zone-based and surge pricing, live dispatch and SOS</li>
-              <li>No-token hosted checkout with HMAC-signed webhooks</li>
-              <li>Tri-party wallets, promo engine and fleet shift reports</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel</li><li class="chip">Multi-tenancy</li><li class="chip">Geo</li><li class="chip">Stripe</li></ul>
-          </article>
-
-          <!-- ===== Personal / Open source ===== -->
-          <article class="project reveal" data-cat="health personal">
-            <div class="project-top">
-              <span class="project-type">Healthcare · SaaS</span><span class="badge badge-amber">In progress</span>
-            </div>
-            <h3>Clinics – Clinic Management SaaS</h3>
-            <span class="project-metric">Laravel 13 · 550+ tests</span>
-            <p>Reception, queues, visits, prescriptions and patient records for multi-specialty clinics, with a patient PWA — now being built into a multi-tenant SaaS with clinics and branches.</p>
-            <ul class="project-features">
-              <li>Prescription builder over ~27,600 Egyptian drugs with allergy alerts by active ingredient and drug family</li>
-              <li>National-ID parsing and Arabic-tolerant patient search</li>
-              <li>Daily accounts with doctor revenue shares, A5 printing and WhatsApp sharing</li>
-              <li>Patient PWA with chat and pre-visit complaints</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 13</li><li class="chip">Livewire 4</li><li class="chip">Multi-tenancy</li><li class="chip">mPDF</li><li class="chip">PWA</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="fintech enterprise personal">
-            <div class="project-top">
-              <span class="project-type">Accounting · SaaS</span><span class="badge badge-amber">In progress</span>
-            </div>
-            <h3>Tawazun – Accounting SaaS</h3>
-            <span class="project-metric">800+ tests · 175 routes</span>
-            <p>A multi-tenant accounting platform for Egyptian businesses: general ledger, inventory, sales, purchasing and treasury, with Egyptian tax rules built in.</p>
-            <ul class="project-features">
-              <li>Double-entry general ledger with a 140-account chart of accounts</li>
-              <li>Inventory and warehouses with a shared barcode catalog</li>
-              <li>Sales, purchasing and treasury with VAT and withholding tax; A4 and 80 mm invoices</li>
-              <li>Tenant isolation with PostgreSQL row-level security; offline POS and Egyptian e-invoicing next</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 13</li><li class="chip">React</li><li class="chip">TypeScript</li><li class="chip">Inertia</li><li class="chip">PostgreSQL</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="enterprise personal">
-            <div class="project-top">
-              <span class="project-type">Community · Personal</span>
-            </div>
-            <h3>Quran Competition Platform</h3>
-            <span class="project-metric">Used at a live event · 29 test files</span>
-            <p>Registration, evaluation and results for a regional Quran memorization competition.</p>
-            <ul class="project-features">
-              <li>National-ID registration with level eligibility</li>
-              <li>PDF certificates, evaluation forms and Excel reports</li>
-              <li>Audit logs, daily backups and private access links</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel</li><li class="chip">Tailwind</li><li class="chip">mPDF</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="enterprise personal">
-            <div class="project-top">
-              <span class="project-type">Non-profit · Open source</span>
-              <div class="project-links">
-                <a href="https://github.com/abdallahGhorap1212/al-salam-charity" target="_blank" rel="noopener" aria-label="Al-Salam Charity System on GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a>
-              </div>
-            </div>
-            <h3>Al-Salam Charity Management System</h3>
-            <span class="project-metric">Full-stack · RTL public site</span>
-            <p>Donations, beneficiaries and aid distribution for a charity, with a public Arabic website.</p>
-            <ul class="project-features">
-              <li>RBAC, analytics dashboards and import/export pipelines</li>
-              <li>Bulk printing of barcode beneficiary cards</li>
-              <li>Repository + Service layers on Laravel 12</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel 12</li><li class="chip">Spatie Permission</li><li class="chip">Bootstrap 5</li></ul>
-          </article>
-
-          <article class="project reveal" data-cat="fintech">
-            <div class="project-top">
-              <span class="project-type">Gaming · Production</span>
-              <div class="project-links">
-                <a href="https://instagames.me/" target="_blank" rel="noopener" aria-label="Visit Insta Games"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-              </div>
-            </div>
-            <h3>Insta Games Platform</h3>
-            <span class="project-metric">Carrier billing · production</span>
-            <p>A high-traffic HTML5 games portal monetized through mobile-carrier subscriptions.</p>
-            <ul class="project-features">
-              <li>SMS / PIN subscription activation and cancellation</li>
-              <li>Timed trial access and one-day access links</li>
-              <li>Billing callbacks and a daily summary dashboard (EN/AR)</li>
-            </ul>
-            <ul class="chips"><li class="chip">Laravel</li><li class="chip">Sanctum</li><li class="chip">REST</li></ul>
-          </article>
+        <div class="about-side reveal">
+          <dl class="facts">
+            <div><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
+            <div><dt>Focus</dt><dd>Laravel · FinTech · APIs</dd></div>
+            <div><dt>Experience</dt><dd>3+ years</dd></div>
+            <div><dt>Education</dt><dd>B.Eng. Computer Eng., Al-Azhar</dd></div>
+            <div><dt>Languages</dt><dd>Arabic · English</dd></div>
+            <div><dt>Work mode</dt><dd>Remote · On-site</dd></div>
+          </dl>
+          <div class="principles">
+            <div><h3>Money-safe by design</h3><p>Idempotent webhooks, HMAC-SHA256 signing, server-side card tokenization and full audit trails. Card data never touches app servers.</p></div>
+            <div><h3>Clean, tested architecture</h3><p>Repository + Service + DTO + Enums across every product, with 70–310 automated tests per platform and published API docs.</p></div>
+            <div><h3>Fast delivery, same standards</h3><p>Spec-driven work against written architecture rules: full platforms in weeks, with the same review standards.</p></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ EDUCATION & COMMUNITY ============ -->
-    <section class="section section-alt" id="education">
-      <div class="container">
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="wrap">
         <div class="section-head reveal">
-          <span class="eyebrow">education &amp; community</span>
-          <h2 class="section-title">Foundations</h2>
+          <p class="kicker">Education &amp; community</p>
+          <h2>Foundations</h2>
         </div>
-
-        <div class="edu-grid">
-          <article class="edu-card reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg></div>
-            <h3 style="margin-top:16px">Bachelor of Engineering</h3>
-            <div class="sub">Al-Azhar University · Cairo</div>
-            <div class="dates">10/2017 — 05/2022</div>
+        <div class="edu">
+          <article class="reveal">
+            <span class="when">10/2017 — 05/2022</span>
+            <h3>Bachelor of Engineering</h3>
+            <p class="aside">Al-Azhar University · Cairo</p>
             <p>Major in Mathematics and Computer Engineering · Grade: Very Good (78%).</p>
           </article>
-
-          <article class="edu-card reveal">
-            <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></div>
-            <ul class="edu-list" style="margin-top:16px">
-              <li>
-                <h4>Head of HR — Google Developer Student Clubs, Al-Azhar</h4>
-                <div class="dates">Jan 2022 — Jul 2022</div>
-                <p>Led HR for a 50+ member team — recruitment, onboarding and performance tracking — improving retention by 30%.</p>
-              </li>
-              <li>
-                <h4>Head of IT — Microsoft Student Partners, Al-Azhar</h4>
-                <div class="dates">Sep 2019 — Jun 2020</div>
-                <p>Led the first MSP student activity at Al-Azhar University, running technical operations and mentoring 20+ members.</p>
-              </li>
-              <li>
-                <h4>Technical &amp; Professional Trainer</h4>
-                <div class="dates">03/2018</div>
-                <p>Delivered 16+ hours of training to 200+ students on ICDL, HR fundamentals and formal email, with a 90%+ completion rate.</p>
-              </li>
-            </ul>
+          <article class="reveal">
+            <span class="when">Jan 2022 — Jul 2022</span>
+            <h3>Head of HR — Google Developer Student Clubs, Al-Azhar</h3>
+            <p>Led HR for a 50+ member team (recruitment, onboarding and performance tracking), improving retention by 30%.</p>
+          </article>
+          <article class="reveal">
+            <span class="when">Sep 2019 — Jun 2020</span>
+            <h3>Head of IT — Microsoft Student Partners, Al-Azhar</h3>
+            <p>Led the first MSP student activity at Al-Azhar University, running technical operations and mentoring 20+ members.</p>
+          </article>
+          <article class="reveal">
+            <span class="when">03/2018</span>
+            <h3>Technical &amp; Professional Trainer</h3>
+            <p>Delivered 16+ hours of training to 200+ students on ICDL, HR fundamentals and formal email, with a 90%+ completion rate.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-card reveal">
-          <div class="contact-grid">
-            <div>
-              <span class="eyebrow">contact</span>
-              <h2 class="section-title">Have a backend to build? Let's talk.</h2>
-              <p class="section-lead">Open to full-time backend roles and selected contract work — payments, APIs, platforms. I usually reply within a day.</p>
-              <div class="contact-actions">
-                <a class="btn btn-primary" href="mailto:abdallahghorap8@gmail.com?subject=Hello%20Abdallah">
-                  <svg class="i" aria-hidden="true"><use href="#i-mail"/></svg> Send an email
-                </a>
-                <a class="btn btn-ghost" href="assets/Abdallah_Ghorap_CV.pdf" download>
-                  <svg class="i" aria-hidden="true"><use href="#i-download"/></svg> Download CV
-                </a>
-              </div>
-            </div>
-
-            <div class="contact-methods">
-              <button class="contact-method" type="button" data-copy="abdallahghorap8@gmail.com" style="text-align:left;width:100%">
-                <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></div>
-                <div><small>Email · click to copy</small><span>abdallahghorap8@gmail.com</span></div>
-                <span class="arrow"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg></span>
-              </button>
-              <a class="contact-method" href="tel:+201157202565">
-                <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></div>
-                <div><small>Phone</small><span>+20 115 720 2565</span></div>
-                <span class="arrow"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
-              </a>
-              <a class="contact-method" href="https://wa.me/201228739657" target="_blank" rel="noopener">
-                <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></div>
-                <div><small>WhatsApp</small><span>Chat on WhatsApp</span></div>
-                <span class="arrow"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
-              </a>
-              <a class="contact-method" href="https://github.com/abdallahGhorap1212" target="_blank" rel="noopener">
-                <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></div>
-                <div><small>GitHub</small><span>github.com/abdallahGhorap1212</span></div>
-                <span class="arrow"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
-              </a>
-              <a class="contact-method" href="https://www.linkedin.com/in/abdallahghorap19/" target="_blank" rel="noopener">
-                <div class="principle-icon"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></div>
-                <div><small>LinkedIn</small><span>linkedin.com/in/abdallahghorap19</span></div>
-                <span class="arrow"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
-              </a>
-            </div>
+    <section class="section contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="reveal">
+          <p class="kicker">Contact</p>
+          <h2>Have a backend to build? Let's talk.</h2>
+          <p class="lead">Open to full-time backend roles and selected contract work: payments, APIs, platforms. I usually reply within a day.</p>
+          <div class="cta">
+            <a class="btn btn-solid" href="mailto:abdallahghorap8@gmail.com?subject=Hello%20Abdallah">Send an email</a>
+            <a class="btn" href="assets/Abdallah_Ghorap_CV.pdf" download>Download CV</a>
           </div>
         </div>
+        <ul class="contact-list reveal">
+          <li><span>Email</span><button type="button" class="copy" data-copy="abdallahghorap8@gmail.com">abdallahghorap8@gmail.com <em>copy</em></button></li>
+          <li><span>Phone</span><a href="tel:+201157202565">+20 115 720 2565</a></li>
+          <li><span>WhatsApp</span><a href="https://wa.me/201228739657" target="_blank" rel="noopener">Chat on WhatsApp →</a></li>
+          <li><span>GitHub</span><a href="https://github.com/abdallahGhorap1212" target="_blank" rel="noopener">github.com/abdallahGhorap1212</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/abdallahghorap19/" target="_blank" rel="noopener">linkedin.com/in/abdallahghorap19</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="wrap footer-inner">
       <span>© <span data-year>2026</span> Abdallah Salah Eldin (Ghorap) · Software Engineer | Backend (PHP, Laravel) | FinTech &amp; Payment Systems</span>
-      <span class="mono">built with plain HTML, CSS &amp; JS</span>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 
-  <a class="icon-btn to-top" href="#top" aria-label="Back to top"><svg class="i" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
-  <div class="toast" role="status" aria-live="polite"></div>
-
+  <output class="toast" aria-live="polite"></output>
   <script src="assets/script.js" defer></script>
 </body>
 </html>
